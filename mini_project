@@ -1,0 +1,50 @@
+userlist = ["vinay","pranay","Tarun","varun"]
+user = input("Enter the user name")
+
+if user in userlist:
+    print(user)
+    password = input("Enter your password")
+    if user == 'vinay':
+        for i in range(0,3):
+            if password == '123':
+                print("You have successfully logged in")
+                break
+            elif i ==2:
+                print("you have exhausted the limit, try again tomorrow")
+                break
+            else:
+                print("you have entered wrong password, please enter correctly")
+                password = input("Enter your password")
+    elif user == 'Pranay':
+        for i in range(0,3):
+            if password == '345':
+                print("You have successfully logged in")
+                break
+            elif i ==2:
+                print("you have exhausted the limit, try again tomorrow")
+                break
+            else:
+                print("you have entered wrong password, please enter correctly")
+                password = input("Enter your password")
+    elif user == 'Tarun':
+        for i in range(0,3):
+            if password == '567':
+                print("You have successfully logged in")
+                break
+            elif i ==2:
+                print("you have exhausted the limit, try again tomorrow")
+                break
+            else:
+                print("you have entered wrong password, please enter correctly")
+                password = input("Enter your password")
+    elif user == 'varun':
+        for i in range(0,3):
+            if password == '910':
+                print("You have successfully logged in")
+                break
+            elif i ==2:
+                print("you have exhausted the limit, try again tomorrow")
+                break
+            else:
+                print("you have entered wrong password, please enter correctly")
+                password = input("Enter your password")
