@@ -38,3 +38,17 @@ def bill(q,p=100):
 print(bill(q=10))
 print(bill(q=10,p=120))
 print(bill(q=20))
+
+
+
+
+gold_rate = 100000
+
+def shop():
+    gold_rate = 120000
+    variable_price = 200
+    print(gold_rate+variable_price)
+
+shop()
+print(variable_price)
+print(gold_rate)
