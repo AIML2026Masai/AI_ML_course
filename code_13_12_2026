@@ -65,3 +65,67 @@ print(d1)
 print(d2)
 print(d1.name,d1.breed)
 print(d2.name,d2.breed)
+
+
+---------- Mini Project -----------------
+class Bill:
+     def __init__(self, customer):
+        self.customer = customer   # name of the customer
+        self.items = []            # list of items (starts empty)
+        self.total = 0             # running total (starts at 0)
+     
+     def add_item(self,name,price,qty):
+         amount = price * qty
+         self.items.append([name,price,qty,amount])
+         self.total = self.total + amount
+     
+     def print_bill(self):
+         
+         if self.total >= 500:
+             discount = self.total * 0.05
+         else:
+             discount = 0
+         
+         after_discount = self.total - discount
+         tax = after_discount * 0.10
+         grand_total = after_discount + tax
+         
+         print("\n========== YOUR BILL ==========")
+         print("Customer:", self.customer)
+         print("-" * 32)
+         print(f"{'Item':<12}{'Qty':>4}{'Price':>8}{'Amount':>9}")
+         print("-" * 32)
+         
+         for item in self.items:      # loop through list of items
+            print(f"{item[0]:<12}{item[2]:>4}{item[1]:>8}{item[3]:>9.2f}")
+         print("-" * 32)
+         print(f"{'Total:':<24}{self.total:>8.2f}")
+         print(f"{'Discount:':<24}{discount:>8.2f}")
+         print(f"{'Tax (10%):':<24}{tax:>8.2f}")
+         print("-" * 32)
+         print(f"{'GRAND TOTAL:':<24}{grand_total:>8.2f}")
+         print("=" * 32)
+         
+# 1. Create a bill object
+customer_name = input("Enter customer name: ")
+my_bill = Bill(customer_name)
+
+# 2. Keep adding items until user says no
+while True:
+    name = input("\nItem name (or type 'done' to finish): ")
+
+    if name == "done":
+        break                              # exit the loop
+
+    price = int(input("Price: "))
+    qty = int(input("Quantity: "))
+
+    my_bill.add_item(name, price, qty)   # add to the bill
+    print("Item added!")
+
+# 3. Print the final bill
+my_bill.print_bill()
+
+            
+    
+         
