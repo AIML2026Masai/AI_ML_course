@@ -1,0 +1,40 @@
+def  table(x):
+    for i in range(0,11):
+        print(f"{x}*{i} = {x*i}")
+
+table(15)
+table(99)
+table(85)
+
+
+
+def square_number(n):
+    return n*n
+
+def multiply_45(m):
+    return m*45
+    
+squared_n = square_number(5)
+print(multiply_45(squared_n))
+
+
+def sum(m,n):
+    return m+n
+
+def sum_w_pr(m,n):
+    print(m+n)
+    
+sum_2_num = sum(2,4)
+print(sum_2_num)
+
+sum_2_number = sum_w_pr(2,4)
+print(sum_2_number)
+
+
+def bill(q,p=100):
+    return q*p
+    
+
+print(bill(q=10))
+print(bill(q=10,p=120))
+print(bill(q=20))
