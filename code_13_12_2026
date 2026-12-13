@@ -52,3 +52,16 @@ def shop():
 shop()
 print(variable_price)
 print(gold_rate)
+
+
+class dog:
+    def __init__(self,name,breed):
+        self.name = name
+        self.breed = breed
+
+d1 = dog("Puppy","GS")
+d2 = dog("mike","PM")
+print(d1)
+print(d2)
+print(d1.name,d1.breed)
+print(d2.name,d2.breed)
