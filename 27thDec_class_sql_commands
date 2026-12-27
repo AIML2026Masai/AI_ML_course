@@ -1,0 +1,24 @@
+select * from customers;
+
+select lower(first_name) as small_first_name, lower(last_name) as small_last_name, 
+lower(first_name)||' '||lower(last_name) as full_name,
+lower(first_name)||'.'||lower(last_name)||'@mail.com' as new_email,
+email,
+upper(trim(email)) as cleaned_mail
+from customers;
+
+select * from customers;
+
+select signup_date, strftime('%Y',signup_date) as year, strftime('%m',signup_date) as month,
+strftime('%d',signup_date) as day from customers
+where strftime('%Y',signup_date) = '2025'
+
+SELECT * from customers;
+
+SELECT *, (price-cost) as profit, ((price-cost)/cost)*100 as profit_perc from products;
+
+SELECT name, (price-cost) as profit, ((price-cost)/cost)*100 as profit_perc from products;
+
+SELECT name, (price-cost) as profit, ((price-cost)/cost)*100 as profit_perc,
+round(((price-cost)/cost)*100,2) as rounded_profit_perc, 
+cast(round(((price-cost)/cost)*100,2) as integer) as profit_perc_int  from products;
